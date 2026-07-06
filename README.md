@@ -42,8 +42,9 @@ Over the last several years I have collected these resources to share with indiv
 - [The Consulting Handbook](https://github.com/sdg-1/consulting-handbook) (Seattle Data Guy)
 - [Thoughts on starting your own business](https://www.linkedin.com/posts/alberto-espinoza-es_the-response-to-my-last-post-has-been-overwhelming-activity-7384936278573842432-tVDw) (Alberto Espinoza)
 - [Salary to freelance hourly conversion](https://docs.google.com/spreadsheets/d/1NBUnJBawtwLqQTm4H1Hm_4Rb1Rcnp635UUH9-Dc3XC4) (Thomas Wells)
-- [Consultant Tech Stack](https://www.linkedin.com/posts/naomikorb_heres-my-consultant-tech-stack-i-couldnt-share-7397372644448391168-ECaA) (Naomi Korb Weiss)
+- [Consultant Tech Stack](https://www.linkedin.com/posts/naomikorb_heres-my-consultant-tech-stack-i-couldnt-share-739737[2644448391168-ECaA) (Naomi Korb Weiss)
 - [Working with Consultants Guide and Resources](https://working-with-consultants.ghost.io/) (Jasmine Daly and others)
+- [What Going Solo as a Data Consultant Really Looks Like](https://greyskullanalytics.substack.com/p/what-going-solo-as-a-data-consultant) (Johnny Winter)
 
 ### Favorite Quotes 💬
 
